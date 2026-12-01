@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Ahmed Salah Abdalhfaz — Application Security Researcher">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#EEF2F6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#047857" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#0E7490" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect x="0" y="0" width="1280" height="300" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="300" fill="url(#bg)"/>
+    <rect width="1280" height="300" fill="url(#grid)"/>
+    <circle cx="1120" cy="60" r="320" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1280" height="300" fill="none" stroke="#D8E0E8" stroke-width="1.5"/>
+
+    <g transform="translate(1046 74)" opacity="0.95">
+      <path d="M78 0 L156 30 V96 C156 140 122 168 78 188 C34 168 0 140 0 96 V30 Z"
+            fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linejoin="round" opacity="0.5"/>
+      <path d="M40 96 L68 124 L118 66" fill="none" stroke="url(#stroke)" stroke-width="6"
+            stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="78" cy="96" r="92" fill="none" stroke="#0E7490" stroke-opacity="0.10" stroke-width="1"/>
+      <circle cx="78" cy="96" r="112" fill="none" stroke="#0E7490" stroke-opacity="0.06" stroke-width="1"/>
+    </g>
+
+    <g font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="74" fill="#0E7490" font-size="13" font-weight="600" letter-spacing="4.5">APPLICATION SECURITY · PENETRATION TESTING</text>
+      <text x="64" y="133" fill="#0B0F14" font-size="44" font-weight="700" letter-spacing="-0.5">Ahmed Salah Abdalhfaz</text>
+      <text x="64" y="166" fill="#57606A" font-size="17" letter-spacing="0.2">@Elsfa7-110 · Cairo, Egypt · open source security tooling</text>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace">
+      <rect x="64" y="196" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#D8E0E8"/>
+      <circle cx="86" cy="218" r="4.5" fill="#047857">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="102" y="223" fill="#57606A" font-size="15">
+        <tspan fill="#047857">$</tspan><tspan> whoami </tspan><tspan fill="#0E7490">→</tspan><tspan> appsec · bug bounty · nuclei templates</tspan>
+      </text>
+    </g>
+
+    <rect x="64" y="262" width="150" height="3" rx="1.5" fill="url(#rule)"/>
+  </g>
+</svg>
