@@ -57,7 +57,7 @@ def collect() -> dict:
             repositories(first: 100, ownerAffiliations: OWNER{after}) {{
               pageInfo {{ hasNextPage endCursor }}
               nodes {{
-                name isFork isArchived stargazerCount
+                name isFork isArchived isPrivate stargazerCount
                 languages(first: 8, orderBy: {{field: SIZE, direction: DESC}}) {{
                   edges {{ size node {{ name color }} }}
                 }}
@@ -66,7 +66,8 @@ def collect() -> dict:
           }}
         }}""")
         conn = d["repositoryOwner"]["repositories"]
-        repos += [r for r in conn["nodes"] if not r["isFork"] and not r["isArchived"]]
+        repos += [r for r in conn["nodes"]
+                  if not r["isFork"] and not r["isArchived"] and not r["isPrivate"]]
         if not conn["pageInfo"]["hasNextPage"]:
             break
         cursor = conn["pageInfo"]["endCursor"]
@@ -104,7 +105,7 @@ def esc(s: str) -> str:
 
 def render(stats: dict, p: dict) -> str:
     metrics = [
-        (f"{stats['repos']}", "SOURCE REPOSITORIES"),
+        (f"{stats['repos']}", "PUBLIC REPOSITORIES"),
         (f"{stats['stars']}", "STARS EARNED"),
         (f"{stats['followers']}", "FOLLOWERS"),
         (f"{stats['contributions']}", "CONTRIBUTIONS / 12M"),
