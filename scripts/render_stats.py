@@ -12,7 +12,6 @@ import subprocess
 import sys
 
 OWNER = "Elsfa7-110"
-PHOTO_PATH = "assets/stats-photo-b64.txt"
 W, H = 1000, 360
 
 PALETTES = {
@@ -20,13 +19,11 @@ PALETTES = {
         "bg1": "#0A0E13", "bg2": "#0D1420", "border": "#1B2735",
         "text": "#E6EDF3", "muted": "#8B949E", "label": "#22D3EE",
         "track": "#141D29", "accent1": "#22D3EE", "accent2": "#34D399",
-        "photo_op": "0.32", "photo_blur": "3", "wash": "0.60",
     },
     "light": {
         "bg1": "#FFFFFF", "bg2": "#F6F8FA", "border": "#D8E0E8",
         "text": "#0B0F14", "muted": "#57606A", "label": "#0E7490",
         "track": "#E6EBF0", "accent1": "#0E7490", "accent2": "#047857",
-        "photo_op": "0.24", "photo_blur": "3.4", "wash": "0.80",
     },
 }
 
@@ -46,14 +43,6 @@ def gql(query: str) -> dict:
     if "errors" in data:
         sys.exit(f"GraphQL error: {data['errors']}")
     return data["data"]
-
-
-def load_photo() -> str:
-    try:
-        with open(PHOTO_PATH) as fh:
-            return fh.read().strip()
-    except FileNotFoundError:
-        return ""
 
 
 def collect() -> dict:
@@ -125,15 +114,6 @@ def esc(s: str) -> str:
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def photo_layer(p: dict) -> str:
-    b64 = load_photo()
-    if not b64:
-        return ""
-    return (f'<image x="0" y="0" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice" '
-            f'filter="url(#soft)" opacity="{p["photo_op"]}" href="data:image/jpeg;base64,{b64}"/>'
-            f'<rect x="0" y="0" width="{W}" height="{H}" fill="{p["bg1"]}" opacity="{p["wash"]}"/>')
-
-
 def render(stats: dict, p: dict) -> str:
     # --- contribution heatmap ----------------------------------------------
     weeks = stats["weeks"] or [[0] * 7]
@@ -192,15 +172,10 @@ def render(stats: dict, p: dict) -> str:
       <stop offset="60%" stop-color="{p["accent2"]}" stop-opacity="0.5"/>
       <stop offset="100%" stop-color="{p["accent2"]}" stop-opacity="0"/>
     </linearGradient>
-    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
-      <feGaussianBlur stdDeviation="{p["photo_blur"]}"/>
-      <feColorMatrix type="saturate" values="0.35"/>
-    </filter>
     <clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#card)" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <rect width="{W}" height="{H}" fill="url(#bg)"/>
-    {photo_layer(p)}
     <rect x="0" y="0" width="{W}" height="{H}" fill="none" stroke="{p["border"]}" stroke-width="1.5"/>
 
     <text x="48" y="46" fill="{p["label"]}" font-size="11" font-weight="600" letter-spacing="4">ACTIVITY · LAST 12 MONTHS</text>
