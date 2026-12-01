@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Ahmed Salah Abdalhfaz — Application Security Researcher">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FA"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#0E7490" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="win"><rect x="0" y="0" width="1280" height="340" rx="16"/></clipPath>
+    <clipPath id="body"><rect x="0" y="40" width="1280" height="300"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="1280" height="340" fill="url(#shell)"/>
+    <rect x="0" y="40" width="1280" height="300" fill="url(#dots)" clip-path="url(#body)"/>
+    <circle cx="1010" cy="200" r="300" fill="url(#aura)"/>
+
+    <rect x="0" y="0" width="1280" height="40" fill="#EDF1F5"/>
+    <circle cx="26" cy="20" r="6" fill="#FF5F57"/>
+    <circle cx="48" cy="20" r="6" fill="#FEBC2E"/>
+    <circle cx="70" cy="20" r="6" fill="#28C840"/>
+    <text x="96" y="25" fill="#6E7A87" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">elsfa7-110 — zsh — ~/whoami</text>
+    <line x1="0" y1="40" x2="1280" y2="40" stroke="#DCE3EA" stroke-width="1"/>
+
+    <g transform="translate(1006 96)" opacity="0.42">
+      <path d="M66 0 L132 26 V82 C132 118 104 142 66 158 C28 142 0 118 0 82 V26 Z"
+            fill="none" stroke="url(#bar)" stroke-width="2" stroke-linejoin="round" opacity="0.45"/>
+      <path d="M34 82 L57 105 L99 56" fill="none" stroke="url(#bar)" stroke-width="5"
+            stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+      <circle cx="66" cy="82" r="78" fill="none" stroke="#0E7490" stroke-opacity="0.10"/>
+    </g>
+
+    <g font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="64" y="118" fill="#0B0F14" font-size="42" font-weight="700" letter-spacing="-0.6">Ahmed Salah Abdalhfaz</text>
+      <text x="64" y="150" fill="#5B6673" font-size="16">Application security researcher · penetration tester · Cairo, Egypt</text>
+    </g>
+
+    <line x1="64" y1="176" x2="520" y2="176" stroke="#DCE3EA" stroke-width="1"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15">
+      <text x="64" y="208" fill="#047857">$</text>
+      <text x="86" y="208" fill="#25303C">whoami</text>
+      <text x="176" y="208" fill="#9AA6B2">→</text>
+      <text x="200" y="208" fill="#5B6673">web &amp; API security · auth · recon · reporting</text>
+
+      <text x="64" y="238" fill="#047857">$</text>
+      <text x="86" y="238" fill="#25303C">ls tools/</text>
+      <text x="196" y="238" fill="#9AA6B2">→</text>
+      <text x="220" y="238"><tspan fill="#0E7490">nuclei-templates</tspan><tspan fill="#C3CCD5">  ·  </tspan><tspan fill="#0E7490">burp-extensions</tspan><tspan fill="#C3CCD5">  ·  </tspan><tspan fill="#0E7490">agent-skills</tspan></text>
+
+      <text x="64" y="268" fill="#047857">$</text>
+      <text x="86.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">E<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8937;0.8945;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="95.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">L<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0300;0.8750;0.8758;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="104.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">S<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0600;0.8562;0.8570;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="113.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">F<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0900;0.8375;0.8383;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="122.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">A<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.1200;0.8187;0.8196;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="131.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">7<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.1500;0.8000;0.8008;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="140.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">-<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.1800;0.7812;0.7821;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="149.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">1<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.2100;0.7625;0.7633;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="158.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">1<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.2400;0.7438;0.7446;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <text x="167.0" y="268" fill="#0B0F14" font-weight="600" opacity="1">0<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.2700;0.7250;0.7258;1" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/></text>
+      <rect x="176.0" y="256" width="9" height="16" fill="#0E7490">
+        <animate attributeName="x" values="95.0;95.0;104.0;113.0;122.0;131.0;140.0;149.0;158.0;167.0;176.0;167.0;158.0;149.0;140.0;131.0;122.0;113.0;104.0;95.0;86.0;86.0" keyTimes="0.0000;0.0300;0.0600;0.0900;0.1200;0.1500;0.1800;0.2100;0.2400;0.2700;0.3000;0.7250;0.7438;0.7625;0.7812;0.8000;0.8187;0.8375;0.8562;0.8750;0.8937;1.0000" calcMode="discrete" dur="4.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="64" y="296" width="180" height="3" rx="1.5" fill="url(#bar)"/>
+  </g>
+</svg>

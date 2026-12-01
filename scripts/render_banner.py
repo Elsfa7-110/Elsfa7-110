@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import os
 
+PHOTO_PATH = "assets/photo-b64.txt"
 TEXT = "ELSFA7-110"
 CHAR_W = 9.0
 X0 = 86.0
@@ -26,6 +27,7 @@ PALETTES = {
         "out": "#8B99A8", "tool": "#22D3EE", "sep": "#33414F",
         "typed": "#E6EDF3", "cursor": "#22D3EE",
         "a1": "#22D3EE", "a2": "#34D399", "aura": "#22D3EE", "aura_op": "0.16",
+        "photo_op": "0.52", "photo_blur": "2.6", "photo_wash": "0.22",
     },
     "light": {
         "shell1": "#FFFFFF", "shell2": "#F4F7FA", "chrome": "#EDF1F5",
@@ -35,8 +37,28 @@ PALETTES = {
         "out": "#5B6673", "tool": "#0E7490", "sep": "#C3CCD5",
         "typed": "#0B0F14", "cursor": "#0E7490",
         "a1": "#0E7490", "a2": "#047857", "aura": "#0E7490", "aura_op": "0.10",
+        "photo_op": "0.42", "photo_blur": "2.6", "photo_wash": "0.68",
     },
 }
+
+
+def load_photo() -> str:
+    try:
+        with open(PHOTO_PATH) as fh:
+            return fh.read().strip()
+    except FileNotFoundError:
+        return ""
+
+
+def photo_layer(p: dict) -> str:
+    b64 = load_photo()
+    if not b64:
+        return ""
+    return (f'<image x="820" y="40" width="460" height="300" preserveAspectRatio="xMidYMid slice" '
+            f'filter="url(#soft)" mask="url(#photoFade)" opacity="{p["photo_op"]}" '
+            f'href="data:image/jpeg;base64,{b64}"/>'
+            f'<rect x="820" y="40" width="460" height="300" fill="{p["shell2"]}" '
+            f'opacity="{p["photo_wash"]}" mask="url(#photoFade)"/>')
 
 
 def typing_chars(p: dict) -> str:
@@ -91,6 +113,17 @@ def render(p: dict) -> str:
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.2" fill="{p["dots"]}" fill-opacity="0.10"/>
     </pattern>
+    <filter id="soft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="{p["photo_blur"]}"/>
+    </filter>
+    <linearGradient id="fadeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="38%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="photoFade" maskUnits="userSpaceOnUse" x="820" y="40" width="460" height="300">
+      <rect x="820" y="40" width="460" height="300" fill="url(#fadeGrad)"/>
+    </mask>
     <clipPath id="win"><rect x="0" y="0" width="1280" height="340" rx="16"/></clipPath>
     <clipPath id="body"><rect x="0" y="40" width="1280" height="300"/></clipPath>
   </defs>
@@ -107,13 +140,7 @@ def render(p: dict) -> str:
     <text x="96" y="25" fill="{p["chrome_text"]}" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">elsfa7-110 — zsh — ~/whoami</text>
     <line x1="0" y1="40" x2="1280" y2="40" stroke="{p["hair"]}" stroke-width="1"/>
 
-    <g transform="translate(1006 96)" opacity="0.42">
-      <path d="M66 0 L132 26 V82 C132 118 104 142 66 158 C28 142 0 118 0 82 V26 Z"
-            fill="none" stroke="url(#bar)" stroke-width="2" stroke-linejoin="round" opacity="0.45"/>
-      <path d="M34 82 L57 105 L99 56" fill="none" stroke="url(#bar)" stroke-width="5"
-            stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
-      <circle cx="66" cy="82" r="78" fill="none" stroke="{p["aura"]}" stroke-opacity="0.10"/>
-    </g>
+    {photo_layer(p)}
 
     <g font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
       <text x="64" y="118" fill="{p["name"]}" font-size="42" font-weight="700" letter-spacing="-0.6">Ahmed Salah Abdalhfaz</text>
