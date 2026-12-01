@@ -58,7 +58,8 @@
       <text x="220" y="238"><tspan fill="#22D3EE">nuclei-templates</tspan><tspan fill="#33414F">  ·  </tspan><tspan fill="#22D3EE">burp-extensions</tspan><tspan fill="#33414F">  ·  </tspan><tspan fill="#22D3EE">agent-skills</tspan></text>
 
       <text x="64" y="268" fill="#34D399">$</text>
-      <rect x="86" y="256" width="9" height="16" fill="#22D3EE">
+      <text x="86" y="268" fill="#E6EDF3" font-weight="600">ELSFA7-110</text>
+      <rect x="174" y="256" width="9" height="16" fill="#22D3EE">
         <animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/>
       </rect>
     </g>
