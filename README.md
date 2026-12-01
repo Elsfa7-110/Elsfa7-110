@@ -75,7 +75,7 @@ automation — because the fastest way to learn a bug class is to automate it.
 </tr>
 </table>
 
-## by the numbers
+## github stats
 
 <div align="center">
 <picture>
@@ -111,8 +111,8 @@ Sponsorships fund the templates, extensions, and tooling that stay free and publ
 
 <div align="center">
 
-<a href="https://github.com/sponsors/Elsfa7-110"><img src="https://img.shields.io/badge/GitHub_Sponsors-Sponsor_@Elsfa7--110-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=FFFFFF" alt="GitHub Sponsors"></a>
-<a href="https://paypal.me/ASalahAbdalhfaz"><img src="https://img.shields.io/badge/PayPal-One--time-00457C?style=for-the-badge&logo=paypal&logoColor=FFFFFF" alt="PayPal"></a>
+<a href="https://github.com/sponsors/Elsfa7-110"><img src="https://img.shields.io/badge/GitHub_Sponsors-0B0F14?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA" alt="GitHub Sponsors"></a>
+<a href="https://paypal.me/ASalahAbdalhfaz"><img src="https://img.shields.io/badge/PayPal-0B0F14?style=for-the-badge&logo=paypal&logoColor=00457C" alt="PayPal"></a>
 
 </div>
 

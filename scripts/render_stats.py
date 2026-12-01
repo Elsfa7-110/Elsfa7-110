@@ -104,7 +104,7 @@ def esc(s: str) -> str:
 
 def render(stats: dict, p: dict) -> str:
     metrics = [
-        (f"{stats['repos']}", "PUBLIC REPOSITORIES"),
+        (f"{stats['repos']}", "SOURCE REPOSITORIES"),
         (f"{stats['stars']}", "STARS EARNED"),
         (f"{stats['followers']}", "FOLLOWERS"),
         (f"{stats['contributions']}", "CONTRIBUTIONS / 12M"),
