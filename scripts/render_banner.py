@@ -37,7 +37,7 @@ PALETTES = {
         "out": "#5B6673", "tool": "#0E7490", "sep": "#C3CCD5",
         "typed": "#0B0F14", "cursor": "#0E7490",
         "a1": "#0E7490", "a2": "#047857", "aura": "#0E7490", "aura_op": "0.10",
-        "photo_op": "0.42", "photo_blur": "2.6", "photo_wash": "0.68",
+        "photo_op": "0.50", "photo_blur": "2.4", "photo_wash": "0.50",
     },
 }
 
