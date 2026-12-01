@@ -179,7 +179,7 @@ def render(stats: dict, p: dict) -> str:
     <rect x="0" y="0" width="{W}" height="{H}" fill="none" stroke="{p["border"]}" stroke-width="1.5"/>
 
     <text x="48" y="46" fill="{p["label"]}" font-size="11" font-weight="600" letter-spacing="4">ACTIVITY · LAST 12 MONTHS</text>
-    <text x="952" y="46" fill="{p["muted"]}" font-size="12" text-anchor="end">{stats["contributions"]} contributions · past year</text>
+    <text x="952" y="46" fill="{p["muted"]}" font-size="12" text-anchor="end">daily grid · 52 weeks</text>
     <rect x="48" y="60" width="120" height="2.5" rx="1.25" fill="url(#rule)"/>
 
     {"".join(bars)}
