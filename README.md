@@ -34,13 +34,13 @@ automation — because the fastest way to learn a bug class is to automate it.
 <tr>
 <td width="50%" valign="top">
 
-**[Elsfa7110-Oneliner-bughunting](https://github.com/Elsfa7-110/Elsfa7110-Oneliner-bughunting)** · 72★
+**[Elsfa7110-Oneliner-bughunting](https://github.com/Elsfa7-110/Elsfa7110-Oneliner-bughunting)** ·
 <br><sub>Curated one-liners for real bug-bounty work — dalfox/XSStrike scans, recon pipelines, and the shell glue around them.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[top-burpsuite-plugins-extensions](https://github.com/Elsfa7-110/top-burpsuite-plugins-extensions)** · 28★
+**[top-burpsuite-plugins-extensions](https://github.com/Elsfa7-110/top-burpsuite-plugins-extensions)** ·
 <br><sub>A curated, searchable list of Burp Suite extensions worth installing.</sub>
 
 </td>
@@ -48,13 +48,13 @@ automation — because the fastest way to learn a bug class is to automate it.
 <tr>
 <td width="50%" valign="top">
 
-**[kenzer-templates](https://github.com/Elsfa7-110/kenzer-templates)** · 21★
+**[kenzer-templates](https://github.com/Elsfa7-110/kenzer-templates)** ·
 <br><sub>1,289 jaeles/kenzer templates for vulnerability discovery.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[mynuclei-templates](https://github.com/Elsfa7-110/mynuclei-templates)** · 12★
+**[mynuclei-templates](https://github.com/Elsfa7-110/mynuclei-templates)** ·
 <br><sub>Nuclei templates for finding security vulnerabilities at scale.</sub>
 
 </td>
@@ -62,13 +62,13 @@ automation — because the fastest way to learn a bug class is to automate it.
 <tr>
 <td width="50%" valign="top">
 
-**[Hermes-BugHunter](https://github.com/Elsfa7-110/Hermes-BugHunter)** · Python
+**[Hermes-BugHunter](https://github.com/Elsfa7-110/Hermes-BugHunter)** ·
 <br><sub>98 agent skills for bug-bounty research, web app testing, attack-surface assessment, and reporting.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[AI-JAILBREAKS](https://github.com/Elsfa7-110/AI-JAILBREAKS)** · 8★
+**[AI-JAILBREAKS](https://github.com/Elsfa7-110/AI-JAILBREAKS)** ·
 <br><sub>System prompts, persona locks, and agent operating specs for frontier and open-weight models.</sub>
 
 </td>
